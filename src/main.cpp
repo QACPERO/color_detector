@@ -96,17 +96,7 @@ void loop() {
   // ------------------------------------------------
   String nazwaKoloru = "NIEZNANY";
 
-  if (r_norm > 200 && g_norm < 180 && b_norm < 180) { nazwaKoloru = "CZERWONY"; } 
-  else if (r_norm < 180 && g_norm > 200 && b_norm < 180) { nazwaKoloru = "ZIELONY"; } 
-  else if (r_norm < 180 && g_norm < 180 && b_norm > 200) { nazwaKoloru = "NIEBIESKI"; } 
-  else if (r_norm > 200 && g_norm > 200 && b_norm < 180) { nazwaKoloru = "ZOLTY"; } 
-  else if (r_norm > 200 && g_norm < 180 && b_norm > 200) { nazwaKoloru = "MAGENTA"; } 
-  else if (r_norm < 180 && g_norm > 200 && b_norm > 200) { nazwaKoloru = "CYJAN"; } 
-  else if (r_norm > 200 && g_norm > 200 && b_norm > 200) { nazwaKoloru = "BIALY"; }
-  
-  if (r_raw < R_MIN + 30 && g_raw < G_MIN + 30 && b_raw < B_MIN + 30) {
-    nazwaKoloru = "CZARNY";
-  }
+ 
 
   // ------------------------------------------------
   // KROK 4: INTERFEJS GRAFICZNY NA OLED
@@ -137,7 +127,7 @@ void loop() {
   display.drawLine(0, 36, 128, 36, SSD1306_WHITE);
 
   // --- DUŻY NAPIS KOLORU NA DOLE ---
-  display.setCursor(0, 44);
+  display.setCursor(0, 48);
   display.setTextSize(2); 
   display.print(nazwaKoloru);
 
