@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../color_detector"
+		},
+		{
+			"name": "colordetector",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
